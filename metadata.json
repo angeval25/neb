@@ -1,0 +1,8 @@
+
+{
+  "name": "Baloncesto NEB - Elite Academy Management",
+  "description": "A comprehensive basketball academy management system featuring roles for players, coaches, and administrators. Includes enrollment management, payment tracking, performance dashboards, and automated landing page configuration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
